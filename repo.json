@@ -1,0 +1,8 @@
+{
+  "name": "MirzaStream-Drama",
+  "description": "Ekstensi CloudStream MirzaStream-Drama",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/plugins.json"
+  ]
+}
