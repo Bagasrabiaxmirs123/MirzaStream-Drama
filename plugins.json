@@ -81,22 +81,27 @@
     "name": "GfyMultimedx"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://z3.idlixku.com&sz=%size%",
-    "fileHash": "sha256-0497a6ce1fa057aba30f8df740d2407e43c05d9a386121aad094462fb0bab2cd",
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/idlix.png",
+    "fileHash": "sha256-35a138d2e7c6361b892ee35eda2eda04aa0979eebd82a7b796728ee29c49ad83",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
-    "fileSize": 65498,
+    "repositoryUrl": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/repo.json",
+    "fileSize": 68055,
     "status": 1,
     "language": "id",
     "authors": [
-      "ExtremeBoy"
+      "Hexated",
+      "Phisher98",
+      "Zivalez"
     ],
     "tvTypes": [
       "Movie",
-      "TvSeries"
+      "TVSeries",
+      "AsianDrama",
+      "Anime"
     ],
-    "version": 10,
+    "version": 21,
     "internalName": "Idlix",
+    "description": "Nonton Film & Series Streaming Idlix Subtitle Indonesia",
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/Idlix.cs3",
     "name": "Idlix"
   },
@@ -293,6 +298,29 @@
     "internalName": "LK21",
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/LK21.cs3",
     "name": "LK21"
+  },
+  {
+    "iconUrl": "https://www.loklok.tv/favicon.ico",
+    "fileHash": "sha256-11e423052c98ea0d53e37385959e1eb75681744d11f2e908330a5122e272b987",
+    "apiVersion": 1,
+    "repositoryUrl": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/repo.json",
+    "fileSize": 43376,
+    "status": 3,
+    "language": "en",
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "version": 3,
+    "internalName": "Loklok",
+    "description": "Watch Movies, TV Series, Anime & Asian Drama with subtitles",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/Loklok.cs3",
+    "name": "Loklok"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://themoviebox.org&sz=%size%",
