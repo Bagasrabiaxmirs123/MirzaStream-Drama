@@ -488,26 +488,25 @@
     "name": "Pahe"
   },
   {
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/Pencuri.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "Pencuri",
-    "internalName": "Pencuri",
-    "authors": [
-      "kingpoky"
-    ],
-    "description": "PencuriMovie — tema DooPlay (div.ml-item/div.movieplay).",
-    "fileSize": 13401,
-    "repositoryUrl": "https://github.com/kingpoky/cloudstream-repo",
-    "language": "id",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "AsianDrama"
-    ],
-    "iconUrl": "https://ww44.pencurimovie.baby/favicon.ico",
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/pencurimovie.png",
+    "fileHash": "sha256-87117c059e7c4f0c1321a42c0a365f2af5d77fc473834dc48a600fd144d3a6c3",
     "apiVersion": 1,
-    "fileHash": "sha256-9f98dee95c3f33fab4c0e3771ed41d1c97d6e7a9c55bb4d6619a00d7cc60ddf9"
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 14763,
+    "status": 3,
+    "language": "id",
+    "authors": [
+      "Phisher98",
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 6,
+    "internalName": "Pencurimovie",
+    "description": "Nonton Film & Serial Streaming Online",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/Pencurimovie.cs3",
+    "name": "Pencurimovie"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=simplycufflinks.com&sz=%size%",
