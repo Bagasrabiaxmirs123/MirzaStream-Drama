@@ -60,112 +60,6 @@
     "fileHash": "sha256-8a868e01f6fc89e97793be79cedff369850ec4f9efdc24366ba7901415419137"
   },
   {
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/CtgStream.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "Ctg Stream",
-    "internalName": "Ctg Stream",
-    "authors": [
-      "Faisal"
-    ],
-    "description": "multi Language Provider",
-    "fileSize": 21713,
-    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
-    "language": "en",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "AsianDrama",
-      "Anime",
-      "Torrent"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-4f792078033a2a31eb30a61053a454f924455071162d6881efca64652bd7cbef"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/DramaQu.cs3",
-    "status": 1,
-    "version": 4,
-    "name": "DramaQu",
-    "internalName": "DramaQu",
-    "authors": [
-      "TeKuma25"
-    ],
-    "description": "Nonton streaming drama Korea, drama Asia, dan film subtitle Indonesia terupdate dari DramaQu.",
-    "fileSize": 30979,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
-    "language": "id",
-    "tvTypes": [
-      "AsianDrama",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dramaqu.ad&sz=%size%",
-    "apiVersion": 1,
-    "fileHash": "sha256-ad41adafa66ef018bcf5c09c7e54f3823f30551e05eb780fc545cd739aa9ebf5"
-  },
-  {
-    "iconUrl": "https://i.ibb.co.com/Jjzsxm9F/cropped-lk21-1.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 24041,
-    "status": 1,
-    "language": "id",
-    "authors": [
-      "Asm0d3usX"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 1,
-    "internalName": "Filmkita",
-    "description": "📺 Streaming Movie and TV Series",
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/Filmkita.cs3",
-    "name": "Filmkita"
-  },
-  {
-    "iconUrl": "https://i.ibb.co.com/Cs2n4h1v/filmlokal.jpg",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 20434,
-    "status": 1,
-    "language": "id",
-    "authors": [
-      "Asm0d3usX"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 1,
-    "internalName": "Filmlokal",
-    "description": "📺 Streaming Movie and TV Series",
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/Filmlokal.cs3",
-    "name": "Filmlokal"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/FreeReels.cs3",
-    "status": 1,
-    "version": 35,
-    "name": "FreeReels",
-    "internalName": "FreeReels",
-    "authors": [
-      "AdiManu"
-    ],
-    "fileSize": 37720,
-    "repositoryUrl": "https://github.com/kingpoky/cloudstream-repo",
-    "language": "id",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "Anime",
-      "AsianDrama"
-    ],
-    "iconUrl": "https://free-reels.com/free-reels.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-6b08c8a115d4038c63d919008c87cf3a3c458872ac9a4d24e295478429d33ea2"
-  },
-  {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://gfymultimedx.online&sz=%size%",
     "fileHash": "sha256-488d12386ff62cb0a3925e2c02f42721ee36d40c0962188600db327ea6ef80a4",
     "apiVersion": 1,
@@ -249,27 +143,6 @@
     "iconUrl": "https://v2.samehadaku.how/wp-content/uploads/2023/02/Wano_Country_Arc-300x168.png",
     "apiVersion": 1,
     "fileHash": "sha256-b71f7af3a6819cff3dfd3d3325fc1e47796ac0e22181c9a01d1316ae95ff7da1"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/JustPlay.cs3",
-    "status": 1,
-    "version": 6,
-    "name": "JustPlay",
-    "internalName": "JustPlay",
-    "authors": [
-      "KSHITIJ8473"
-    ],
-    "description": "Movies and series from multiple sources",
-    "fileSize": 272642,
-    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
-    "apiVersion": 1,
-    "fileHash": "sha256-010dfb5de36119e8016ffdd025977e4bbc29a6f7bd13bdecaa5fc62dac9e646d"
   },
   {
     "iconUrl": "https://i.ibb.co.com/KjQdk4YC/kawanfilm.png",
@@ -422,26 +295,6 @@
     "name": "LK21"
   },
   {
-    "iconUrl": "https://midasxxi.com/wp-content/uploads/2024/01/cropped-favicon.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 23444,
-    "status": 1,
-    "language": "id",
-    "authors": [
-      "Asm0d3usX"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 1,
-    "internalName": "MidasXXi",
-    "description": "📺 Streaming Movie and TV Series",
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/MidasXXi.cs3",
-    "name": "MidasXXi"
-  },
-  {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://themoviebox.org&sz=%size%",
     "fileHash": "sha256-ec550df106377823ef3a35a44a1b2cdd827e3b881b9c795ffe44904b9b5bfe15",
     "apiVersion": 1,
@@ -461,28 +314,6 @@
     "internalName": "MovieBox",
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/MovieBox.cs3",
     "name": "MovieBox"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/Multimovies.cs3",
-    "status": 1,
-    "version": 7,
-    "name": "Multimovies",
-    "internalName": "Multimovies",
-    "authors": [
-      "raghav,phisher,csksy"
-    ],
-    "description": "Multimovies - Movies, TV Shows & Anime. All sources: Cineverse, GD Mirror, Vidout, Nxsha (multi-server) and more",
-    "fileSize": 120347,
-    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://multimovies.casa/wp-content/uploads/2024/01/cropped-CompressJPEG.online_512x512_image.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-25e5ec8b40620966d7b03c99f207e4756de4c364429a8be6d680744fdbd67847"
   },
   {
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/NetNaija.cs3",
@@ -766,46 +597,6 @@
     "name": "PusatFilm"
   },
   {
-    "iconUrl": "https://i.ibb.co.com/qFdDYpcD/pusatmovie.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
-    "fileSize": 23941,
-    "status": 1,
-    "language": "id",
-    "authors": [
-      "Asm0d3usX"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 1,
-    "internalName": "Pusatmovie",
-    "description": "📺 Streaming Movie and TV Series",
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/Pusatmovie.cs3",
-    "name": "Pusatmovie"
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=http://159.89.250.250&sz=%size%",
-    "fileHash": "sha256-dd1c17e92b6365022f1add388299f8c509881f6854bafb492c2a3a894066373d",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
-    "fileSize": 18509,
-    "status": 1,
-    "language": "id",
-    "authors": [
-      "ExtremeBoy"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 1,
-    "internalName": "Rebahin",
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/Rebahin.cs3",
-    "name": "Rebahin"
-  },
-  {
     "iconUrl": "https://i.ibb.co.com/bMKwcDtH/sarangfilm.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
@@ -844,30 +635,6 @@
     "description": "📺 Streaming Movie and TV Series",
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/Savefilm.cs3",
     "name": "Savefilm"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/SDmovies.cs3",
-    "status": 1,
-    "version": 4,
-    "name": "SDmovies",
-    "internalName": "SDmovies",
-    "authors": [
-      "Faisal"
-    ],
-    "description": "Multi language Movies and Tv shows provider",
-    "fileSize": 23735,
-    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
-    "language": "hi",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "AsianDrama",
-      "Anime",
-      "Torrent"
-    ],
-    "iconUrl": "https://sdmoviespoint.cyou/favicon.ico",
-    "apiVersion": 1,
-    "fileHash": "sha256-f44e4429934eb9fbc38fcb59949bc591f0d0914963eba5f94d28375cc1399747"
   },
   {
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-Drama/main/Sflix.cs3",
